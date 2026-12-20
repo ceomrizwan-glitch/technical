@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Cleanly installed ceiling ventilation ducts">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4eeea"/><stop offset="1" stop-color="#b8d4ca"/></linearGradient><linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f9fcfb"/><stop offset="1" stop-color="#8ea9a2"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><circle cx="1000" cy="130" r="180" fill="#fff" opacity=".28"/>
+<path d="M0 590 Q280 510 550 590 T1200 560 V800 H0Z" fill="#3e8e7e" opacity=".18"/>
+<g fill="url(#metal)" stroke="#718f87" stroke-width="12"><path d="M80 190h1040v150H80Z"/><path d="M220 340h150v360H220Z"/><path d="M660 340h150v360H660Z"/><path d="M950 340h150v360H950Z"/></g><g stroke="#3e8e7e" stroke-width="10"><path d="M150 210v110m110-110v110m110-110v110m110-110v110m110-110v110m110-110v110m110-110v110m110-110v110"/></g>
+</svg>

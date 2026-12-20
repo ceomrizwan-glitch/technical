@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Modern HVAC ductwork and air conditioning installation">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4eeea"/><stop offset="1" stop-color="#b8d4ca"/></linearGradient><linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f9fcfb"/><stop offset="1" stop-color="#8ea9a2"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><circle cx="1000" cy="130" r="180" fill="#fff" opacity=".28"/>
+<path d="M0 590 Q280 510 550 590 T1200 560 V800 H0Z" fill="#3e8e7e" opacity=".18"/>
+<g fill="none" stroke="#3e8e7e" stroke-width="34" opacity=".9"><path d="M-30 180 H680 Q760 180 760 260 V420 H1260"/><path d="M180 -20 V140 Q180 220 260 220 H480"/><path d="M900 -20 V100 Q900 180 980 180 H1220"/></g><g fill="url(#metal)" stroke="#718f87" stroke-width="10"><rect x="470" y="390" width="330" height="150" rx="22"/><rect x="825" y="300" width="270" height="170" rx="22"/><rect x="100" y="300" width="250" height="130" rx="20"/></g><g stroke="#78968e" stroke-width="8" opacity=".7"><path d="M520 420v90m45-90v90m45-90v90m45-90v90m45-90v90M870 330v110m55-110v110m55-110v110"/></g>
+</svg>
